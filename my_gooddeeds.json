@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mg3mxm61-471sza",
+    "title": "Kutubxona kitob sovg'a qildim",
+    "description": "Yaxshi kitob berdim",
+    "type": "CHARITY",
+    "createdAt": "2025-09-28T11:47:25.946Z"
+  },
+  {
+    "id": "mg3mxm62-al612u",
+    "title": "Onlayn kurs o'tdim",
+    "description": "Dasturlash saboqlarini berdi",
+    "type": "TEACH",
+    "createdAt": "2025-09-28T11:47:25.946Z"
+  },
+  {
+    "id": "mg3mxm62-rq0by3",
+    "title": "Qo'shniya yordam berdim",
+    "description": "Darcha ta'mirlashda yordam berdim",
+    "type": "HELP",
+    "createdAt": "2025-09-28T11:47:25.946Z"
+  }
+]
